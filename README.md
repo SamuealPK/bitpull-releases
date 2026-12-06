@@ -72,7 +72,7 @@ The tools:
 - `bitpull_schedule`: schedule, schedule_save, schedule_delete, schedule_run
 - `bitpull_cloud_agents`: cloud_agents, cloud_quote, cloud_github, cloud_agent_start, cloud_agent_status, cloud_agent_message, cloud_agent_stop, cloud_bring_back: agents on machines BitPull rents, working with your computer off
 - `bitpull_connectors`: connectors, use_connector, connector_add, connector_reconnect
-- `bitpull_jobs`: file_limits, save_job_files: large files of any kind, encrypted here and sent directly; results are saved in a folder you authorised and then deleted from BitPull's store
+- `bitpull_jobs`: file_limits, save_job_files, render_plan, render, render_status, render_stop (from 0.1.60: a Blender scene rendered on other computers' graphics cards, approved with one click): large files of any kind, encrypted here and sent directly; results are saved in a folder you authorised and then deleted from BitPull's store
 - `bitpull_repos`: read_manifest, prepare_publish, publish_repo, remove_repo
 - `bitpull_setup`: setup_status, install, start_app, recheck_setup, download_model, updates, check_updates, language, set_language, integrations, connect_tool, authorize_folder, remove_folder, network, set_network
 - `bitpull_account`: plans, open_account_page, open_payment_page
@@ -95,6 +95,7 @@ bitpull run python:3.12-slim -- python -c "print(1)"
 bitpull network            your computers (add/remove <computer> changes your network)
 bitpull run python:3.12-slim --mine -- python -c "print(1)"
 bitpull run busybox --file big.bin=./big.bin --out ./results -- sh -c "gzip -c big.bin > out/big.bin.gz"
+bitpull render film.blend   (from 0.1.60) a Blender scene rendered on other computers' graphics cards; frames and MP4 next to it
 bitpull code --mode plan   the Projects agent on this folder, planning first (modes: ask, edits, auto, plan)
 bitpull code -p "fix the failing test" --mode auto --json    without a terminal, for scripts and CI
 bitpull review --pr 42 --post   review a GitHub pull request and comment on its lines (needs gh)
@@ -124,7 +125,6 @@ Terms: https://bitpull.cloud/legal/terms · Privacy: https://bitpull.cloud/legal
 ## Third-party notices
 
 The editor in Projects uses the Seti file icon theme of Visual Studio Code (© Microsoft Corporation, MIT; Seti UI © Jesse Weed, MIT), the language associations of Visual Studio Code's built-in extensions (MIT), Codicons (© Microsoft Corporation, CC BY 4.0), Monaco Editor (MIT), vscode-textmate and vscode-oniguruma (MIT) and xterm.js (MIT); extensions installed from Open VSX keep their own licences. Their licences ship with the app (Projects › Settings › Credits). From 0.1.50 the optional VS Code in Projects is VSCodium (MIT), downloaded from its official releases and checked with SHA-256; Microsoft's language packs for VS Code (MIT) come from Open VSX.
-
 ## Downloads in this repository
 
 This repository hosts the signed release builds of the BitPull desktop app; the source code of the app, the CLI and the MCP server is at [SamuealPK/bitpull-client](https://github.com/SamuealPK/bitpull-client) (FSL-1.1-ALv2; the server is not included). Get the latest version from the [Releases](https://github.com/SamuealPK/bitpull-releases/releases/latest) page, from https://bitpull.cloud/download or with the install scripts above.
