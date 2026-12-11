@@ -106,12 +106,15 @@ bitpull run busybox --file big.bin=./big.bin --out ./results -- sh -c "gzip -c b
 bitpull render film.blend   (from 0.1.60) a Blender scene rendered on other computers' graphics cards; frames and MP4 next to it
 bitpull code --mode plan   the Projects agent on this folder, planning first (modes: ask, edits, auto, plan)
 bitpull code -p "fix the failing test" --mode auto --json    without a terminal, for scripts and CI
-bitpull review --pr 42 --post   review a GitHub pull request and comment on its lines (needs gh)
+bitpull review --pr 42 --post   review a pull request and comment on it: GitHub (gh), and from 0.1.64 GitLab (glab), Bitbucket, Azure DevOps (az)
 bitpull review --init-ci   write a GitHub Actions workflow that reviews every pull request
 bitpull review --fix       propose fixes to your changes and commit them after a yes
 bitpull autopilot 42       keep pull request 42 under control until merged: fix failed checks, conflicts, comments
 bitpull cloud "add tests" --pr --autopilot   a cloud agent on the pushed GitHub branch (--copy: what is here)
 bitpull cloud list | logs <id> --follow | send <id> "…" | stop <id> | pull <id>
+bitpull acp                (from 0.1.64) the Projects agent inside JetBrains IDEs and Zed (Agent Client Protocol)
+bitpull remote ssh user@host:/path   (from 0.1.64) a server's folder for Projects; "remote devcontainer on|off" for dev containers
+bitpull blender …          (from 0.1.64) Blender for a video's folder, in the sandbox when it uses resources made by others
 ```
 
 From a phone, open https://app.bitpull.cloud: after turning on "Use from your phone" in the app on your computer and scanning its code, the phone shows that computer's Projects, terminal, chat and settings, encrypted end to end. Everything runs on the computer. Terminals opened from the phone keep running on the computer for an hour after the phone goes away, and chat answers are saved by the computer.
@@ -142,6 +145,7 @@ This repository hosts the signed release builds of the BitPull desktop app; the 
 - **macOS:** open the `.dmg` and drag BitPull to Applications. The first time, right-click the app and choose Open (the install script avoids this step).
 - **Windows:** run the `-setup.exe` installer. If SmartScreen appears, choose More info → Run anyway. The Windows builds are not Authenticode-signed yet: if Smart App Control or an antivirus blocks the app or its files (bitpull-agent.exe, winpty), see https://bitpull.cloud/help.
 - **Linux:** install the `.deb` or `.rpm`, or make the `.AppImage` executable and run it.
+- **ARM (from 0.1.64):** Windows on ARM (`arm64-setup.exe`) and Linux on ARM (`aarch64` / `arm64` packages) have their own builds.
 
 Every file's SHA-256 is listed on the release page and in https://bitpull.cloud/install.json.
 
