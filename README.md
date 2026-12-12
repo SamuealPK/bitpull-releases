@@ -44,6 +44,9 @@ BitPull is a desktop app (macOS, Windows, Linux), a command line and an MCP serv
 
 Not affiliated with other products named BitPull. Website: https://bitpull.cloud · Guide for AI assistants: https://bitpull.cloud/llms.txt · Install data with SHA-256: https://bitpull.cloud/install.json
 
+- **Models (from 0.1.65):** a tab to download any open-weight model from Hugging Face for yourself or your group, train it on your data with Soup (on your computer for free, your group's, the community's or a rented GPU; layer streaming lets small cards train medium models), keep its versions, use the finished one everywhere and lend it if you want. On Macs with Apple silicon models run on Apple's MLX.
+- **Also in 0.1.65:** the Projects agent's long conversations drop old results that are no longer needed (CLM, an open decision model, optional in Set up this computer) instead of summarising everything; an invisible AI watermark in pictures and videos, checked with `bitpull ai-mark <file>`; free open voices for dubbing in German, Russian, Arabic and Bengali.
+
 ## Install
 
 | System | Command |
@@ -115,6 +118,7 @@ bitpull cloud list | logs <id> --follow | send <id> "…" | stop <id> | pull <id
 bitpull acp                (from 0.1.64) the Projects agent inside JetBrains IDEs and Zed (Agent Client Protocol)
 bitpull remote ssh user@host:/path   (from 0.1.64) a server's folder for Projects; "remote devcontainer on|off" for dev containers
 bitpull blender …          (from 0.1.64) Blender for a video's folder, in the sandbox when it uses resources made by others
+bitpull ai-mark <file>     (from 0.1.65) whether a picture or video carries BitPull's AI mark (metadata, invisible watermark)
 ```
 
 From a phone, open https://app.bitpull.cloud: after turning on "Use from your phone" in the app on your computer and scanning its code, the phone shows that computer's Projects, terminal, chat and settings, encrypted end to end. Everything runs on the computer. Terminals opened from the phone keep running on the computer for an hour after the phone goes away, and chat answers are saved by the computer.
@@ -136,7 +140,7 @@ Terms: https://bitpull.cloud/legal/terms · Privacy: https://bitpull.cloud/legal
 
 ## Third-party notices
 
-The editor in Projects uses the Seti file icon theme of Visual Studio Code (© Microsoft Corporation, MIT; Seti UI © Jesse Weed, MIT), the language associations of Visual Studio Code's built-in extensions (MIT), Codicons (© Microsoft Corporation, CC BY 4.0), Monaco Editor (MIT), vscode-textmate and vscode-oniguruma (MIT) and xterm.js (MIT); extensions installed from Open VSX keep their own licences. Their licences ship with the app (Projects › Settings › Credits). From 0.1.50 the optional VS Code in Projects is VSCodium (MIT), downloaded from its official releases and checked with SHA-256; Microsoft's language packs for VS Code (MIT) come from Open VSX.
+The editor in Projects uses the Seti file icon theme of Visual Studio Code (© Microsoft Corporation, MIT; Seti UI © Jesse Weed, MIT), the language associations of Visual Studio Code's built-in extensions (MIT), Codicons (© Microsoft Corporation, CC BY 4.0), Monaco Editor (MIT), vscode-textmate and vscode-oniguruma (MIT) and xterm.js (MIT); extensions installed from Open VSX keep their own licences. Their licences ship with the app (Projects › Settings › Credits). From 0.1.50 the optional VS Code in Projects is VSCodium (MIT), downloaded from its official releases and checked with SHA-256; Microsoft's language packs for VS Code (MIT) come from Open VSX. From 0.1.65: training uses Soup (Apache-2.0) and uv (MIT/Apache-2.0); decisions use CLM v0.1 (Contrastive-LM, Apache-2.0) with Qwen3-8B (Apache-2.0) through llama.cpp (MIT); open voices are Piper voices (Thorsten and OHF datasets CC0, ClArTTS CC BY 4.0, OpenSLR 37 CC BY-SA 4.0) read by sherpa-onnx (Apache-2.0); vLLM (Apache-2.0) on BitPull's rented GPUs. All downloaded from their official sources and checked.
 
 ## Downloads in this repository
 
