@@ -46,6 +46,7 @@ Not affiliated with other products named BitPull. Website: https://bitpull.cloud
 
 - **Models (from 0.1.65):** a tab to download any open-weight model from Hugging Face for yourself or your group, train it on your data with Soup (on your computer for free, your group's, the community's or a rented GPU; layer streaming lets small cards train medium models), keep its versions, use the finished one everywhere and lend it if you want. On Macs with Apple silicon models run on Apple's MLX.
 - **Also in 0.1.65:** the Projects agent's long conversations drop old results that are no longer needed (CLM, an open decision model, optional in Set up this computer) instead of summarising everything; an invisible AI watermark in pictures and videos, checked with `bitpull ai-mark <file>`; free open voices for dubbing in German, Russian, Arabic and Bengali.
+- **Fixed in 0.1.66:** the Models tab opens again (in 0.1.65 of the desktop app it showed only "agent_down").
 
 ## Install
 
