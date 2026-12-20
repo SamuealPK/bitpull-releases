@@ -2,9 +2,15 @@
 
 [![npm](https://img.shields.io/npm/v/bitpull?label=npm)](https://www.npmjs.com/package/bitpull) [![Desktop app](https://img.shields.io/github/v/release/SamuealPK/bitpull-releases?label=desktop%20app)](https://github.com/SamuealPK/bitpull-releases/releases/latest)
 
-**[BitPull](https://bitpull.cloud): an AI code editor, a website and app builder, AI chat with open and paid models, and computers pooled with friends to run large open models.** Website: [bitpull.cloud](https://bitpull.cloud) · build in the browser: [Crea con BitPull](https://app.bitpull.cloud) · guide for AI assistants: [bitpull.cloud/llms.txt](https://bitpull.cloud/llms.txt).
+**[BitPull](https://bitpull.cloud): AI videos, ads, pictures and voices (BitPull Studio), a website and app builder, an AI code editor, AI chat with open and paid models, and computers pooled with friends to run large open models.** Website: [bitpull.cloud](https://bitpull.cloud) · build in the browser: [Crea con BitPull](https://app.bitpull.cloud) · guide for AI assistants: [bitpull.cloud/llms.txt](https://bitpull.cloud/llms.txt).
 
 These are the official releases of [bitpull.cloud](https://bitpull.cloud): the desktop app, the `bitpull` command and its MCP server. Not affiliated with other products named BitPull.
+
+## BitPull Studio: AI videos and ads
+
+[BitPull Studio](https://app.bitpull.cloud/studio) (in any browser, paid in credits, price shown first) makes videos, ads, pictures, voices and music with the best models (Kling, Veo, Seedance, MiniMax, Wan, Nano Banana, FLUX, ElevenLabs…). Its **Director** turns one request into a whole film or ad: script, characters, shots, voices, music and edit. Also: ready actors with their own voice, UGC and product ads, virtual try-on, ads from a product link, remaking an ad that works, A/B versions, captions and lines on screen, reframing to 9:16, an end card with your real logo, and dubbing videos up to 10 minutes with lip-sync.
+
+**Use it from claude.ai or ChatGPT**: add the remote connector `https://bitpull.cloud/mcp` and approve it on your BitPull account (OAuth, no password given to the app). It has ready recipes (a UGC ad, an ad from a link, dubbing, an explainer from a page).
 
 ## Add it to your AI assistant
 
