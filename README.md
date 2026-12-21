@@ -4,11 +4,13 @@
 
 **[BitPull](https://bitpull.cloud): AI videos, ads, pictures and voices (BitPull Studio), a website and app builder, an AI code editor, AI chat with open and paid models, and computers pooled with friends to run large open models.** Website: [bitpull.cloud](https://bitpull.cloud) · build in the browser: [Crea con BitPull](https://app.bitpull.cloud) · guide for AI assistants: [bitpull.cloud/llms.txt](https://bitpull.cloud/llms.txt).
 
-These are the official releases of [bitpull.cloud](https://bitpull.cloud): the desktop app, the `bitpull` command and its MCP server. Not affiliated with other products named BitPull.
+These are the official releases of [bitpull.cloud](https://bitpull.cloud): the desktop app, the `bitpull` command and its MCP server. Not affiliated with other products named BitPull: it is not the music label Bitpull nor bitpull.io.
 
 ## BitPull Studio: AI videos and ads
 
 [BitPull Studio](https://app.bitpull.cloud/studio) (in any browser, paid in credits, price shown first) makes videos, ads, pictures, voices and music with the best models (Kling, Veo, Seedance, MiniMax, Wan, Nano Banana, FLUX, ElevenLabs…). Its **Director** turns one request into a whole film or ad: script, characters, shots, voices, music and edit. Also: ready actors with their own voice, UGC and product ads, virtual try-on, ads from a product link, remaking an ad that works, A/B versions, captions and lines on screen, reframing to 9:16, an end card with your real logo, and dubbing videos up to 10 minutes with lip-sync.
+
+About Studio, page by page: [overview](https://bitpull.cloud/studio), [the Director](https://bitpull.cloud/studio/director), [video from a web page](https://bitpull.cloud/studio/video-from-a-page), [avatars and actors](https://bitpull.cloud/studio/avatars), [dubbing and captions](https://bitpull.cloud/studio/dubbing), [models and prices](https://bitpull.cloud/studio/models). In the website builder and the chat at [app.bitpull.cloud](https://app.bitpull.cloud), the AI uses Studio too: ask for a logo, pictures, a video, a voice-over or music, confirm the price on the card, and it lands in your site or in the chat.
 
 **Use it from claude.ai or ChatGPT**: add the remote connector `https://bitpull.cloud/mcp` and approve it on your BitPull account (OAuth, no password given to the app). It has ready recipes (a UGC ad, an ad from a link, dubbing, an explainer from a page).
 
